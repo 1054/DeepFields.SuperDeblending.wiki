@@ -1,0 +1,32 @@
+==== Where to find the code ====
+
+Current version of the code are stored under:
+* <just the root of our data directory>/
+  * goFine.sm
+  * goSimu.sm
+  * goCorrectdf.sm
+  * do_Galsub
+  * do_Galfit
+  * do_GalfitRunqsub
+
+
+==== What are the code doing ====
+
+This code will first prepare galfit input files, which will divide the input image into many small overlapping boxes, then call galfit to fit each box, and finally combine the galfit output in each box as a full output result file. 
+
+
+==== How to run the code ====
+
+<code bash>
+./do_Galsub <TODO>
+</code>
+
+<code bash>
+./do_Galfit <TODO>
+</code>
+
+
+
+
+
+
