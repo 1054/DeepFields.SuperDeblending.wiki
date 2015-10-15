@@ -11,14 +11,14 @@ The prior catalog can vary at each band, and needs to be carefully selected. At 
 Since we make use of multiwavelength SED information to reduce the deep initial catalog at each band, the SED fitting becomes an important step. Our SED fitting tool ([[superdeblending-galsed]]) will read a plain text catalog (with certain text format) then produce some SED fitting result files. These SED fitting result files will be used both to derive physical properties of galaxies, and for our reducing of catalog ([[superdeblending-redcat]]) at large PSF bands. 
 
 Therefore, a simple flow of our super-deblending is:
-  (1) having a deep initial catalog, and having multiwavelength images; 
-  (2) running the SED fitting with whatever available and trustable ([[superdeblending-galsed]]); 
-  (3) preparing the prior catalog for photometry ([[superdeblending-redcat]]); 
-  (4) running the photometry ([[superdeblending-galfit]]); 
-  (5) running the simulation ([[superdeblending-galsim]]); 
-  (6) checking the photometric residual image, find additional sources ([[superdeblending-addcat]]) and loop over from step (3); 
-  (7) moving to next band and loop over from step (2); 
-  (8) deriving final super-deblended photometry and catalog; producing galaxy multiwavelength cutouts/montages ([[superdeblending-galmon]]); and obtaining other scientific results and analyses; 
+*   (1) having a deep initial catalog, and having multiwavelength images; 
+*   (2) running the SED fitting with whatever available and trustable ([[superdeblending-galsed]]); 
+*   (3) preparing the prior catalog for photometry ([[superdeblending-redcat]]); 
+*   (4) running the photometry ([[superdeblending-galfit]]); 
+*   (5) running the simulation ([[superdeblending-galsim]]); 
+*   (6) checking the photometric residual image, find additional sources ([[superdeblending-addcat]]) and loop over from step (3); 
+*   (7) moving to next band and loop over from step (2); 
+*   (8) deriving final super-deblended photometry and catalog; producing galaxy multiwavelength cutouts/montages ([[superdeblending-galmon]]); and obtaining other scientific results and analyses; 
 
 
 
