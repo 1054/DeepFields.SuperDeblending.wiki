@@ -20,10 +20,10 @@ TODO
 
 ==== How to run the code ====
 
-<code bash>
+<pre>
 sm
 macro read AGN_N.sm AGN_N_Parallel an_input_catalog.txt
-</code>
+</pre>
 
 
 
