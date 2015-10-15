@@ -24,11 +24,11 @@ TODO
 
 ==== How to run the code ====
 
-<code bash>
+<pre>
 idl
 AstroDepthFaireMontage, "an_input_catalog.txt", 12345
 ; 12345 is assumed to be the source ID, stored in the first column of the input catalog
-</code>
+</pre>
 
 
 
