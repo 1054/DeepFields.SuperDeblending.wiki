@@ -1,3 +1,5 @@
-The code are stored under:
-* Galfit_XXX
+Current version of the code are stored under:
+* .
+
+
 
