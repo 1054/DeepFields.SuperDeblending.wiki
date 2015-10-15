@@ -2,12 +2,12 @@
 
 Current version of the code are stored under:
 * <just the root of our data directory>/
-  * goFine.sm
-  * goSimu.sm
-  * goCorrectdf.sm
-  * do_Galsub
-  * do_Galfit
-  * do_GalfitRunqsub
+** goFine.sm
+** goSimu.sm
+** goCorrectdf.sm
+** do_Galsub
+** do_Galfit
+** do_GalfitRunqsub
 
 
 ==== What are the code doing ====
@@ -17,13 +17,13 @@ This code will first prepare galfit input files, which will divide the input ima
 
 ==== How to run the code ====
 
-<code bash>
+<pre>
 ./do_Galsub <TODO>
-</code>
+</pre>
 
-<code bash>
+<pre>
 ./do_Galfit <TODO>
-</code>
+</pre>
 
 
 
