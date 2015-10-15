@@ -1,0 +1,29 @@
+==== Where to find the code ====
+
+Current version of the code are stored under:
+* GalSed_201500_v2/
+** AGN_N.sm
+** fit_engine.sm
+** base03_3_cost_z02_chab
+** etc.
+
+Next version of the code will be stored under:
+* GalSed_201500_v4/
+
+
+==== What are the code doing ====
+
+This code will use a catalog as input to perform SED fitting and produce fitting results. 
+
+TODO
+
+
+==== How to run the code ====
+
+<code bash>
+sm
+macro read AGN_N.sm AGN_N_Parallel an_input_catalog.txt
+</code>
+
+
+
