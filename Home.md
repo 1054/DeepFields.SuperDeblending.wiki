@@ -18,6 +18,8 @@ The prior catalog can vary at each band, and needs to be carefully selected. At 
 
 Since we make use of multiwavelength SED information to reduce the deep initial catalog at each band, the SED fitting becomes an important step. Our SED fitting tool ([[superdeblending-galsed]]) will read a plain text catalog (with certain text format) then produce some SED fitting result files. These SED fitting result files will be used both to derive physical properties of galaxies, and for our reducing of catalog ([[superdeblending-galcat]]) at large PSF bands. 
 
+### Flow chart
+
 Therefore, a simple flow of our super-deblending is:
 *   (1) having a deep initial catalog, and having multiwavelength images; 
 *   (2) running the SED fitting with whatever available and trustable ([[superdeblending-galsed]]); 
